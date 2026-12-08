@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="llm-dispatch",
-    version="1.0.1",
+    version="1.0.2",
     author="M. Adhitya",
     author_email="adhitya5119@gmail.com",
     description="Route prompts to the right LLM by complexity. Supports Groq, OpenAI, Anthropic. Save cost, keep quality.",
